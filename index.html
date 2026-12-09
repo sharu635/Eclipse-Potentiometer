@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Eclipse Potentiometer – Observatory Survival</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        background: #040711;
+        overflow: hidden;
+        font-family: 'Segoe UI', 'Orbitron', system-ui, -apple-system, sans-serif;
+        color: #e2f1ff;
+        user-select: none;
+      }
+      #game-container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 50% 25%, #0c1730 0%, #040711 75%);
+      }
+      canvas {
+        box-shadow: 0 0 48px rgba(0, 212, 255, 0.16);
+        border: 1px solid rgba(56, 189, 248, 0.25);
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game-container"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "eclipse-potentiometer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futuristic astronomical observatory survival game built with Phaser 3, TypeScript, and Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
